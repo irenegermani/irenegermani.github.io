@@ -22,7 +22,6 @@ const Header = ({mounted, resolvedTheme, setTheme, scrolled}: HeaderProps): JSX.
           <NavLink title="Research" href="/research"/>
           <NavLink title="Data" href="/projects"/>
           <NavLink title="Teaching" href="/teaching"/>
-          <NavLink title="CV" href="/misc"/>
           <button type="button" aria-label="Change theme" className="cursor-pointer hover:bg-gray-300 p-1 dark:hover:bg-gray-600 focus:outline-none focus:ring focus:border-blue-30 rounded-md ml-1 sm:ml-2" disabled={!mounted} onClick={() => { setTheme(resolvedTheme === 'light' ? 'dark' : 'light'); }}>
             <abbr title="Switch theme">
               {resolvedTheme === 'light' ? (<Moon size={20} aria-label="Moon" />) : (<Sun size={20} aria-label="Sun" />)}
